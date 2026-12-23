@@ -35,7 +35,7 @@ const modal = new Modal(modalContainer, {
 });
 
 function formatPrice(price: number | null): string {
-    return price === null ? 'Бесценно' : `${price} синапсов`;
+    return price === null ? 'Бесценно' : `${price.toLocaleString('ru-RU')} синапсов`;
 }
 
 function toCardData(product: IProduct): ICardData {

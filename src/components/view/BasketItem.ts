@@ -39,7 +39,7 @@ export class BasketItem extends Component<IBasketItemData> {
         return {
             index,
             title: product.title,
-            priceLabel: product.price === null ? 'Бесценно' : `${product.price} синапсов`,
+            priceLabel: product.price === null ? 'Бесценно' : `${product.price.toLocaleString('ru-RU')} синапсов`,
         };
     }
 }

@@ -28,7 +28,7 @@ export class Basket extends Component<IBasketData> {
     }
 
     set total(value: number) {
-        this.priceElement.textContent = `${value} синапсов`;
+        this.priceElement.textContent = `${value.toLocaleString('ru-RU')} синапсов`;
     }
 
     set isEmpty(value: boolean) {
